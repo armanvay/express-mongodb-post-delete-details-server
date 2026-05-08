@@ -31,7 +31,7 @@ const UserCard = ({ user ,deleteuser}) => {
                     {" "}
                     <Button variant="outline">Details</Button>
                   </Link>
-                  <Link href={`/user/${user._id}`}>
+                  <Link href={`/user/${user._id}/edit`}>
                     {" "}
                     <Button variant="outline">Edit</Button>
                   </Link>
